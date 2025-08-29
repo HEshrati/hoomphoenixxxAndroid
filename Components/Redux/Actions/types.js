@@ -1,0 +1,59 @@
+export const UPDATE_USER_ID = 'updateUserId';
+export const UPDATE_LEGACY_USER_ID = 'updateLegacyUserId';
+export const UPDATE_FIRST_NAME = 'updateFirstName';
+export const UPDATE_LAST_NAME = 'updateLastName';
+export const UPDATE_DISPLAY_NAME = 'updateDisplayName';
+export const UPDATE_PASSWORD = 'updatePassword';
+export const UPDATE_EMAIL = 'updateEmail';
+export const UPDATE_PHONE_NUMBER = 'updatePhoneNumber';
+export const UPDATE_ACCESS_TOKEN = 'updateAccessToken';
+export const UPDATE_REFRESH_TOKEN = 'updateRefreshToken';
+export const UPDATE_REGION_ID = 'updateRegionId';
+export const UPDATE_CURRENCY_ID = 'updateCurrencyId';
+export const UPDATE_UNIQUE_USER_ID = 'updateUniqueUserId';
+export const UPDATE_GENDER_ID = 'updateGenderId';
+export const UPDATE_BIRTHDAY = 'updateBirthday';
+export const UPDATE_PICTURE = 'updatePicture';
+export const UPDATE_PRIVATE_KEY = 'updatePrivateKey';
+export const UPDATE_PUBLIC_KEY = 'updatePublicKey';
+export const UPDATE_HASH = 'updateHash';
+export const UPDATE_CURRENT_TIME = 'updateCurrentTime';
+export const UPDATE_CIPHER_PASSWORD = 'updateCipherPassword';
+export const UPDATE_BROKER_URL = 'updateBroker';
+export const UPDATE_TRIGGER_ACTION_OPTION = 'updateTriggerActionOption';
+
+export const UPDATE_LOGIN_STATE = 'updateLoginState';
+export const UPDATE_THEME = 'updateTheme';
+export const UPDATE_LANGUAGE = 'updateLanguage';
+export const UPDATE_SMS_STATE = 'updateSmsState';
+export const UPDATE_EMAIL_STATE = 'updateEmailState';
+export const UPDATE_NOTIF_STATE = 'updateNotifState';
+export const UPDATE_HAS_PERMISSION = 'updateHasPermission';
+export const UPDATE_NOTIFICATION_COUNT = 'updateNotificationCount';
+export const UPDATE_SHOW_MODAL = 'updateShowModal';
+export const LOG_OUT = 'userLogOut';
+
+export const ADD_DEVICE = 'addDevice';
+export const DELETE_DEVICE = 'deleteDevice';
+export const UPDTAE_FIRMWARE_VERSION = 'updateFirmwareVersion';
+export const UPDTAE_SHARED_KEY = 'updateSharedKey';
+export const DELETE_ALL_DEVICES = 'deleteAllDevices';
+
+export const ADD_ZONE = 'addZone';
+export const DELETE_ZONE = 'deleteZone';
+export const UPDTAE_ZONE_NAME = 'updateZoneName';
+export const UPDTAE_ZONE_ICON = 'updateZoneIcon';
+export const UPDTAE_ZONE_LOCATION = 'updateZoneLocation';
+export const DELETE_ALL_ZONES = 'deleteAllZones';
+
+export const ADD_ACTION_GROUP = 'addActionGroup';
+export const DELETE_ACTION_GROUP_WITH_ID = 'deleteActionGroupWithId';
+export const DELETE_ACTION_GROUP_WITH_DEVICE_ID =
+  'deleteActionGroupWithDeviceId';
+export const UPDTAE_ACTION_GROUP_NAME = 'updateActionGroupName';
+export const UPDTAE_ACTION_GROUP_ZONE = 'updateActionGroupZone';
+export const UPDATE_IS_AUTH = 'updateIsAuth';
+export const UPDATE_SESSION_ENABLE = 'updateSessionEnable';
+export const UPDATE_REMAINING_TIME = 'updateRemainingTime';
+export const UPDATE_IS_LIMITED = 'updateIsLimited';
+export const DELETE_ALL_ACTION_GROUPS = 'deleteAllActionGroups';
